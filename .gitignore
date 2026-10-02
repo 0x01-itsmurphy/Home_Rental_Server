@@ -70,10 +70,6 @@ web_modules/
 .yarn-integrity
 
 # dotenv environment variables file
-.env
-.env.test
-.env.production
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -128,7 +124,6 @@ tmp/
 public/uploads/
 
 # IDE files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -187,3 +182,4 @@ lib/
 config/local.json
 config/development.json
 config/production.json
+config.bat
